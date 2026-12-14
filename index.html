@@ -1,0 +1,36 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LUCKY PAY</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#080d18;color:white;font-family:Arial,sans-serif}
+header{padding:25px;background:#101b31;border-bottom:1px solid #193b69}
+h1{color:#3987ff;margin:0}
+main{max-width:650px;margin:35px auto;padding:20px}
+.card{background:#111c30;border:1px solid #203d65;border-radius:15px;padding:24px}
+h2{margin-top:0}
+p{color:#aabbd4;line-height:1.6}
+button{width:100%;padding:15px;background:#2677ed;color:white;border:0;border-radius:9px;font-size:16px;font-weight:bold}
+input{width:100%;padding:14px;margin:12px 0 20px;background:#081323;border:1px solid #345276;border-radius:8px;color:white}
+footer{text-align:center;color:#75849b;padding:30px}
+</style>
+</head>
+<body>
+<header><h1>LUCKY PAY</h1><p>Pagamentos inteligentes</p></header>
+<main>
+<div class="card">
+<h2>Central de pagamentos</h2>
+<p>Bem-vindo ao LUCKY PAY. Seu sistema de pagamentos da LUCKY SALAS.</p>
+<label>Valor da cobrança (R$)</label>
+<input type="number" id="valor" placeholder="Ex: 10.00" min="0.01" step="0.01">
+<button onclick="alert('Integração Pix será configurada na próxima etapa!')">Gerar cobrança Pix</button>
+<p>Ambiente de demonstração. Nenhum pagamento real é processado.</p>
+</div>
+</main>
+<footer>LUCKY PAY © 2026</footer>
+</body>
+</html>
